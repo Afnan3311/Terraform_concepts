@@ -1,20 +1,33 @@
 
+# Terraform downloaded providers and working directories
+**/.terraform/
+
 # Terraform state files
 *.tfstate
 *.tfstate.*
+
+# Terraform dependency lock files
+.terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+*.plan
+
+# Terraform backup files
+*.backup
+*.bak
+*.old
+*~
 
 # Terraform crash logs
 crash.log
 crash.*.log
 
-# Terraform configuration directories
-.terraform/
-
-# Terraform variable files (may contain sensitive information)
+# Terraform variable files
 *.tfvars
 *.tfvars.json
 
-# Override files
+# Terraform override files
 override.tf
 override.tf.json
 *_override.tf
@@ -24,11 +37,7 @@ override.tf.json
 .terraformrc
 terraform.rc
 
-# Plan files
-*.tfplan
-tfplan
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Backup files
-*.backup
-# Terraform dependency lock file
-.terraform.lock.hcl
